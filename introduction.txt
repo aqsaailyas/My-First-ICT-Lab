@@ -2,3 +2,5 @@ My name is Student.
 I am learning Git and GitHub.
 This is my first repository.
 lets make some changes in this file and observe.
+
+i have made some more changes after cloning.
